@@ -1,0 +1,7 @@
+* bug-fix-revert                0fd43bb [origin/bug-fix-revert] Revert "Fix typo in README"
+  bug-fix-typo                  99b6813 [origin/bug-fix-typo] Fix typo in README
+  main                          c9f29ce [origin/main] Merge branch 'bug-fix-typo'
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert 0fd43bb Revert "Fix typo in README"
+  remotes/origin/bug-fix-typo   99b6813 Fix typo in README
+  remotes/origin/main           c9f29ce Merge branch 'bug-fix-typo'

@@ -1,0 +1,16 @@
+Task 7 – Merge Branch
+
+Command:
+git checkout main
+
+Command:
+git merge bug-fix-typo
+
+Merge verification:
+git show --stat --oneline HEAD
+
+Output:
+c9f29ce (HEAD -> main) Merge branch 'bug-fix-typo'
+
+README.md | 2 ++
+1 file changed, 2 insertions(+)
